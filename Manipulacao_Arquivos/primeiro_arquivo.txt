@@ -1,0 +1,5 @@
+
+ Nome: Rodolfo
+ Email: rodolfo@gmail.com
+ Empresa: Tebe Sensores
+ Cargo: Estagio FullStack Python + React
