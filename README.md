@@ -20,6 +20,7 @@ O curso aborda desde os fundamentos da linguagem até manipulação de arquivos,
 ---
 
 ## Estrutura do repositório
+ ``` bash
 python-fiap
 │
 ├── trabalhando_variaveis
@@ -31,7 +32,7 @@ python-fiap
 ├── manipulando_arquivos_terceiros
 ├── Manipulacao_Usuarios
 └── sistemaoperacional_com_api_externa
-
+ ```
 Cada pasta contém exemplos ou exercícios práticos relacionados aos módulos do curso.
 
 ---
